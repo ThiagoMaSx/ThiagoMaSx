@@ -1,0 +1,22 @@
+Icon sources (some colors and circular backgrounds adapted)
+HTML5 — https://raw.githubusercontent.com/Gusbzz/Gusbzz/4780f52eba63313458c340ab48291400ea5d7fce/assets/icons/html5-0bc43a.svg
+CSS3 — https://raw.githubusercontent.com/Gusbzz/Gusbzz/4780f52eba63313458c340ab48291400ea5d7fce/assets/icons/css3-fd8999.svg
+JavaScript — https://raw.githubusercontent.com/Gusbzz/Gusbzz/4780f52eba63313458c340ab48291400ea5d7fce/assets/icons/javascript-538451.svg
+TypeScript — https://raw.githubusercontent.com/Gusbzz/Gusbzz/4780f52eba63313458c340ab48291400ea5d7fce/assets/icons/typescript-bfc859.svg
+Python — https://raw.githubusercontent.com/Gusbzz/Gusbzz/4780f52eba63313458c340ab48291400ea5d7fce/assets/icons/python-7bb9cd.svg
+Django — https://raw.githubusercontent.com/Gusbzz/Gusbzz/4780f52eba63313458c340ab48291400ea5d7fce/assets/icons/django-e466d9.svg
+DBeaver — https://raw.githubusercontent.com/Gusbzz/Gusbzz/4780f52eba63313458c340ab48291400ea5d7fce/assets/icons/dbeaver-1d39f4.svg
+n8n — https://raw.githubusercontent.com/Gusbzz/Gusbzz/4780f52eba63313458c340ab48291400ea5d7fce/assets/icons/n8n-ba5e94.svg
+OpenCode — https://raw.githubusercontent.com/Gusbzz/Gusbzz/4780f52eba63313458c340ab48291400ea5d7fce/assets/icons/opencode-0fd3ab-raw.svg
+Codex — https://raw.githubusercontent.com/Gusbzz/Gusbzz/4780f52eba63313458c340ab48291400ea5d7fce/assets/icons/codex-9c28a2-raw.svg
+Claude Code — https://raw.githubusercontent.com/Gusbzz/Gusbzz/4780f52eba63313458c340ab48291400ea5d7fce/assets/icons/claudecode-1fd3b7-raw.svg
+Tailwind CSS — https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg
+Node.js — https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg
+GitHub Actions — https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg
+Docker — https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg
+PostgreSQL — https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg
+MySQL — https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg
+LinkedIn — https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg
+Mastra — https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/mastra.svg
+Email — https://cdn.simpleicons.org/gmail/EA4335
+WhatsApp — https://cdn.simpleicons.org/whatsapp/25D366
